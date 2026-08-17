@@ -1,0 +1,5 @@
+.env
+.ftp-deploy-sync-state*
+storage/
+composer.json
+composer.lock
